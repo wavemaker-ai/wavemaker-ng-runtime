@@ -245,7 +245,7 @@ export class AppManagerService implements OnDestroy {
              */
             queryParams = (options && options.queryParams) || this.$security.getRedirectedRouteQueryParams();
             queryParams = this.$security.getQueryString(queryParams);
-            queryParams = queryParams ? '?' + queryParams : '';
+            queryParams = queryParams ? '&pageParams=' + encodeURIComponent(btoa(queryParams)) : '';
 
             const redirectPage = this.$security.getCurrentRoutePage();
             const homePage = getWmProjectProperties().homePage;
