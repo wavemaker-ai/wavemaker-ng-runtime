@@ -1,4 +1,5 @@
 import {Subject} from 'rxjs';
+import {take} from 'rxjs/operators';
 
 import {getPreviewProperties} from './wm-project-properties';
 import {$appDigest, $watch, getNgZone} from './watcher';
@@ -1400,7 +1401,7 @@ export const adjustContainerPosition = (containerElem, parentElem, ref, ele?) =>
          }
          setTranslation3dPosition(containerElem, containerEleTransformations);
      };
-    zoneRef ? zoneRef.onStable.subscribe(apply) : apply();
+    zoneRef ? zoneRef.onStable.pipe(take(1)).subscribe(apply) : apply();
    };
 
 
@@ -1433,7 +1434,7 @@ export const adjustContainerPosition = (containerElem, parentElem, ref, ele?) =>
             }
             setTranslation3dPosition(containerElem, containerEleTransformations);
         };
-        zoneRef ? zoneRef.onStable.subscribe(apply) : apply();
+        zoneRef ? zoneRef.onStable.pipe(take(1)).subscribe(apply) : apply();
    };
 
   /**
@@ -1693,7 +1694,7 @@ export const adjustVerticalPosition = (containerElem, parentElem: HTMLElement, r
                 setTranslation3dPosition(containerElem, matrix);
             }
         };
-    zoneRef ? zoneRef.onStable.subscribe(apply) : apply();
+    zoneRef ? zoneRef.onStable.pipe(take(1)).subscribe(apply) : apply();
 };
 /*export const getParent = (parent: any) => {
     if(parent.hasOwnProperty("isDynamicComponent") || parent.hasOwnProperty("isPageComponent")) {
