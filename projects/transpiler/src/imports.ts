@@ -52,6 +52,7 @@ const TABS_COMPONENT: ImportDef[] = [...TAB_PANE_COMPONENT, { from: '@wm/compone
 const WIZARD_ACTION_DIRECTIVE: ImportDef[] = [{ from: '@wm/components/containers/wizard', name: 'WizardActionDirective' }];
 const WIZARD_STEP_DIRECTIVE: ImportDef[] = [...PARTIAL_CONTAINER, { from: '@wm/components/containers/wizard', name: 'WizardStepComponent' }];
 const WIZARD_COMPONENT: ImportDef[] = [...NG_FORM_MODULE, ...WIZARD_ACTION_DIRECTIVE, ...WIZARD_STEP_DIRECTIVE, { from: '@wm/components/containers/wizard', name: 'WizardComponent' }];
+const WIZARD_STEPPER_COMPONENT: ImportDef[] = [{ from: '@wm/components/containers/wizardstepper', name: 'WizardStepperComponent' }];
 const LAYOUT_GRID_COLUMN_DIRECTIVE: ImportDef[] = [{ from: '@wm/components/containers/layout-grid', name: 'LayoutGridColumnDirective' }];
 const LAYOUT_GRID_ROW_DIRECTIVE: ImportDef[] = [{ from: '@wm/components/containers/layout-grid', name: 'LayoutGridRowDirective' }];
 const LAYOUT_GRID_DIRECTIVE: ImportDef[] = [...LAYOUT_GRID_ROW_DIRECTIVE, ...LAYOUT_GRID_COLUMN_DIRECTIVE, { from: '@wm/components/containers/layout-grid', name: 'LayoutgridDirective' }];
@@ -309,6 +310,7 @@ export const WIDGET_IMPORTS: Map<string, ImportDef[]> = new Map([
     ['wm-video', VIDEO_COMPONENT],
     ['wm-wizard', WIZARD_COMPONENT],
     ['wm-wizardstep', WIZARD_COMPONENT],
+    ['wm-wizardstepper', WIZARD_STEPPER_COMPONENT],
     ['wm-repeat-template', REPEAT_TEMPLATE_DIRECTIVE],
     ['wm-composite', COMPOSITE_DIRECTIVE],
     ['accessroles', ACCESSROLES_DIRECTIVE],
