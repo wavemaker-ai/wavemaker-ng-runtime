@@ -35,6 +35,8 @@ module.exports = {
     "!src/**/*.d.ts",
     "!src/**/*.spec.ts",
     "!src/setup-jest.js",
+    // app bootstrap template: imports font.config / app.config that only exist in a codegen-generated app
+    "!src/main.ts",
     "!projects/**/public_api*.ts",
     "!projects/**/index.ts",
     "!projects/**/src/test.ts",
