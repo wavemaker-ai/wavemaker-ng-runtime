@@ -107,6 +107,7 @@ import { PanelComponent } from '@wm/components/containers/panel';
 import { TabPaneComponent, TabsComponent } from '@wm/components/containers/tabs';
 import { TileDirective } from '@wm/components/containers/tile';
 import { WizardActionDirective, WizardStepComponent, WizardComponent } from '@wm/components/containers/wizard';
+import { WizardStepperComponent } from '@wm/components/containers/wizardstepper';
 
 // Dialogs
 import { AlertDialogComponent } from '@wm/components/dialogs/alert-dialog';
@@ -274,7 +275,7 @@ const componentsModule = [
     PanelComponent,
     TabPaneComponent, TabsComponent,
     TileDirective,
-    WizardActionDirective, WizardStepComponent, WizardComponent,
+    WizardActionDirective, WizardStepComponent, WizardComponent, WizardStepperComponent,
 
     // dialogs
     AlertDialogComponent,
